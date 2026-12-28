@@ -15,7 +15,7 @@ session-loam is a small Python library and CLI that gives an agent durable memor
 - `tests/`: pytest suite. Tests use temporary directories, not the real `~/.session-loam`.
 - `examples/compaction-bridge/`: Claude Code PreCompact and SessionStart hook scripts plus a settings snippet.
 - `DESIGN.md`: the design spec.
-- `site/`: the Astro 4 + Tailwind documentation site, plus a Kubernetes manifest in `site/k8s/`.
+- `site/`: the Astro 7 + Tailwind documentation site, plus a Kubernetes manifest in `site/k8s/`.
 
 ## Commands
 
